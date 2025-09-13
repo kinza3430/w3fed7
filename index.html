@@ -1,0 +1,46 @@
+<!-- spllit screen Landing Page -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Split Screen Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="logo">SPLIT</div>
+    
+    <div class="container">
+        <div class="panel left-panel">
+            <h2>Explore Our Products</h2>
+            <p>Discover innovative solutions that will transform your business and drive growth.</p>
+            <a href="#" class="btn">Learn More</a>
+        </div>
+        
+        <div class="panel right-panel">
+            <h2>Join Our Community</h2>
+            <p>Become part of our growing network and access exclusive resources and benefits.</p>
+            <a href="#" class="btn">Sign Up</a>
+        </div>
+    </div>
+    
+    <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+
+    <script>
+        // Add slight delay to hover effect for smoother transition
+        document.querySelectorAll('.panel').forEach(panel => {
+            panel.addEventListener('mouseover', () => {
+                panel.style.transition = 'all 0.5s ease';
+            });
+        });
+    </script>
+</body>
+</html>
+
